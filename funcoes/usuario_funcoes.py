@@ -25,7 +25,7 @@ def buscar_usuarios(termo):
     return usuarios
 
 def inserir_usuario(nome, email, senha, pais, data_nascimento):
-    # grava o usuário (senha com bcrypt) e já cria a biblioteca dele (1 usuário = 1 biblioteca)
+   
     con = conexao()
     cursor = con.cursor()
     try:
@@ -73,7 +73,7 @@ def atualizar_senha(id, senha):
     return linhas_afetadas > 0
 
 def excluir_usuario(id):
-    # só exclui se não houver compras/avaliações/jogos na biblioteca (senão o banco recusa)
+   
     con = conexao()
     cursor = con.cursor()
     try:
