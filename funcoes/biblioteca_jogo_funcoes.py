@@ -42,7 +42,7 @@ def inserir_biblioteca_jogo(biblioteca_id, jogo_id):
     con.close()
 
 def registrar_horas(biblioteca_id, jogo_id, horas):
-    # soma as horas jogadas e atualiza o último acesso
+    
     con = conexao()
     cursor = con.cursor()
     cursor.execute(
