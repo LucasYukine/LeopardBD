@@ -3,8 +3,7 @@ from decimal import Decimal
 from config.db import conexao
 
 def comprar(usuario_id, forma_pagamento, jogos_ids):
-    # Tudo numa transação só: se algo falhar, nada é gravado.
-    # 1) calcula o preço (maior promoção ativa)  2) cria compra + itens  3) coloca na biblioteca
+    
     con = conexao()
     cursor = con.cursor()
     try:
@@ -104,7 +103,7 @@ def atualizar_status(id, status):
     return linhas_afetadas > 0
 
 def excluir_compra(id):
-    # remove a compra e os itens dela (a biblioteca do usuário não muda)
+   
     con = conexao()
     cursor = con.cursor()
     try:
