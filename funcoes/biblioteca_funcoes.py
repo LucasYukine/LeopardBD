@@ -22,7 +22,7 @@ def buscar_biblioteca_usuario(usuario_id):
     return biblioteca
 
 def inserir_biblioteca(usuario_id):
-    # normalmente a biblioteca já nasce junto com o usuário (inserir_usuario)
+    
     con = conexao()
     cursor = con.cursor()
     cursor.execute(
@@ -33,7 +33,7 @@ def inserir_biblioteca(usuario_id):
     con.close()
 
 def excluir_biblioteca(id):
-    # só exclui se estiver vazia (sem jogos)
+    
     con = conexao()
     cursor = con.cursor()
     cursor.execute("delete from biblioteca where id_biblioteca = %s", (id,))
