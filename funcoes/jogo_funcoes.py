@@ -1,6 +1,6 @@
 from config.db import conexao
 
-# lista o jogo junto com seus gêneros e desenvolvedoras (left join: jogo sem vínculo também aparece)
+
 SQL_LISTAGEM = (
     "select j.id_jogo, j.nome, j.descricao, j.preco, j.modo_jogo, j.tamanho_gb, "
     "j.classificacao_indicativa, j.data_lancamento, "
